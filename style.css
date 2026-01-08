@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Sans-serif;
+    background-color: #fff7f2;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+header {
+    background-color: #d8dca1;
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #c3137d;
+    border-radius: 5px;
+}
+.logoimg{
+    height: 140px;
+    width: 140px;
+}
+.backImage{
+ height: 300px;
+ width: 100%;
+ object-fit: cover;
+}
+
+.topic{
+    text-align: center;
+}
+h1, h2, h3 {
+    color: #b75f92;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-section, .cake-section {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-container {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  height: 1200px;
+  width: 1200px;
+}
+
+.img2{
+    height: 200px;
+    width: 300px;
+}
+.abtimg{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.backimg{
+    height: 100px;
+    width: 2500px;
+}
+.productImg{
+    height: 300px;
+    width: 300px;
+    gap: 50px;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat((200px, 1fr));
+}
+
+
+.price {
+    color: #a14c7e;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+input[type="text"],[type="email"],[type="tel"],[type=message],[textarea="message"]{
+    background-color:  #fafaf8;
+    width: 300px;
+    height: 40px;
+    font-size: 15px;
+}
+button,
+input[type="submit"] {
+    background-color: #7c3564;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover 
+{
+    background-color: #602259;
+}
+a.external {
+    color: #6a0836;
+    text-decoration: underline;
+}
+
+form {
+    background-color:  #d8dca1;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #8c4671;
+}
+ 
+.footer {
+    background-color: #033122;
+    color: #fff;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+.footer-box {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+}
+.footer-box p {
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.footer-box a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-box a:hover {
+    text-decoration: underline;
+}
+
+.footer-logo {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-box {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        margin: 8px 0;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-box {
+        margin-bottom: 20px;
+    }
+
+    form {
+        padding: 15px;
+    }
+    }
+@media(min-width: 768px) and (max-width: 991px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 0 10px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .cake-list,
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        flex-direction: row;
+        text-align: center;
+    }
+    .grid-container,
+    .productImg{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (min-width: 992px) {
+
+    body {
+        font-size: 16px;
+    }
+
+
+    .container {
+        width: 85%;
+    }
+}
